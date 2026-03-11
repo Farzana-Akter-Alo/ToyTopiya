@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@plugin "daisyui/theme" {
+  name: "loght";
+  default: true;
+  --color-primary: #000000;
+  --color-secondary: #11d6e1;
+  --color-button-shop: #fffaf7;
+  --gradient-base-background-2: #11d6e1;
+  --gradient-base-background-3: #fffaf7;
+  --gradient-base-background-4: #fc6171;
+  --gradient-base-background-5: #363636;
+  --gradient-base-background-6: #aaaaaa;
+  --gradient-base-accent-1: #000000;
+  --gradient-base-accent-2: #11d6e1;
+  --gradient-base-accent-3: #fc6171;
+  --gradient-base-accent-4: #e1d14d;
+  --gradient-base-accent-5: #36dbce;
+  --gradient-base-accent-6: #ffffff;
+}
