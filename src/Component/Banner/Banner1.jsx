@@ -1,5 +1,4 @@
 import React from "react";
-// import BoxBoyImg from "../../assets/image-boxboy.jpg";
 import Toys from "../../assets/toys.jpeg";
 import { Link } from "react-router";
 

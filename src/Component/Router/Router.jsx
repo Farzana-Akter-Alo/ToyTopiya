@@ -23,7 +23,7 @@ export const router = createBrowserRouter([
         element: <About></About>,
       },
       {
-        path: "terms & condition",
+        path: "terms-condition",
         element: <Terms></Terms>,
       },
       {
@@ -35,7 +35,7 @@ export const router = createBrowserRouter([
         element: <Contact></Contact>,
       },
       {
-        path: "/my profile",
+        path: "/my-profile",
         element: <MyProfile></MyProfile>,
       },
       {

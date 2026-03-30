@@ -1,10 +1,11 @@
 import React from "react";
 import Banner1 from "../Banner/Banner1";
+import Slider from "../Slider/Slider";
 
 const Home = () => {
   return (
     <div className="">
-      <Banner1/>
+      <Slider/>
     </div>
   );
 };
