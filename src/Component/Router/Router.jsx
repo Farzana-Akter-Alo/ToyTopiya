@@ -2,12 +2,20 @@ import React from "react";
 import { createBrowserRouter } from "react-router";
 import HomeLayOut from "../Layout/HomeLayOut";
 import Home from "../Home/Home";
-import About from "../Pages/About";
-import Faq from "../Pages/Faq";
-import Contact from "../Pages/Contact";
-import Category from "../Pages/Category";
-import Terms from "../Pages/Terms";
-import MyProfile from "../Pages/MyProfile";
+import ToyCardDetails from "../Pages/ToyCardDetails/ToyCardDetails";
+import NewsDetails from "../Pages/Update/NewsDetails";
+import Category from "../Pages/Category/Category";
+import About from "../Pages/About/About";
+import Terms from "../Pages/Terms/Terms";
+import Contact from "../Pages/Contact/Contact";
+import MyProfile from "../Pages/MyProfile/MyProfile";
+import Faq from "../Pages/Faq/Faq";
+import PuzzleToy from "../Pages/Category/PuzzleToy";
+import EducationalToy from "../Pages/Category/EducationalToy";
+import RemotToy from "../Pages/Category/RemotToy";
+import SoftToy from "../Pages/Category/SoftToy";
+import OutdoorToy from "../Pages/Category/OutdoorToy";
+import CraftToy from "../Pages/Category/CraftToy";
 
 export const router = createBrowserRouter([
   {
@@ -41,6 +49,40 @@ export const router = createBrowserRouter([
       {
         path: "/category",
         element: <Category></Category>,
+        children: [
+          {
+            path: "educational",
+            element: <EducationalToy></EducationalToy>,
+          },
+          {
+            path: "puzzle",
+            element: <PuzzleToy></PuzzleToy>,
+          },
+          {
+            path: "remote",
+            element: <RemotToy></RemotToy>,
+          },
+          {
+            path: "soft",
+            element: <SoftToy></SoftToy>,
+          },
+          {
+            path: "outdoor",
+            element: <OutdoorToy></OutdoorToy>,
+          },
+          {
+            path: "craft",
+            element: <CraftToy></CraftToy>,
+          },
+        ],
+      },
+      {
+        path: "/toy/:id",
+        element: <ToyCardDetails></ToyCardDetails>,
+      },
+      {
+        path: "/news/:id",
+        element: <NewsDetails></NewsDetails>,
       },
     ],
   },

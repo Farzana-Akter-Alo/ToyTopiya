@@ -8,7 +8,7 @@ import { Link } from "react-router";
 
 const Footer = () => {
   return (
-    <footer className="mt-10 bg-white md:bg-[var(--gradient-base-background-4)] rounded p-8">
+    <footer className=" bg-white md:bg-[var(--gradient-base-background-4)] rounded p-8">
       <div className="max-w-5xl mx-auto flex flex-col items-center text-center gap-6">
         <h2 className="md:text-white text-[var(--gradient-base-background-4)] text-md md:text-xl font-extrabold">
           ToyTopiya
@@ -50,8 +50,7 @@ const Footer = () => {
       </div>
 
       <p className="text-xs text-sm mt-10 md:mt-6 md:text-sm text-center opacity-60 md:opacity-50">
-        Copyright © {new Date().getFullYear()} - All right reserved by ACME
-        Industries Ltd
+        Copyright © {new Date().getFullYear()} ToyTopiya - All rights reserved
       </p>
     </footer>
   );

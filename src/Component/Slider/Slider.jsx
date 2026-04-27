@@ -12,7 +12,11 @@ import { Link } from "react-router";
 
 const Slider = () => {
   return (
-    <Swiper pagination={{ clickable: true }} modules={[Pagination, Autoplay]}>
+    <Swiper
+      pagination={{ clickable: true }}
+      autoplay={{ delay: 3000 }}
+      modules={[Pagination, Autoplay]}
+    >
       <SwiperSlide>
         <div className="relative">
           <img
@@ -27,7 +31,7 @@ const Slider = () => {
             <p className="mt-4 text-sm md:text-xl text-white drop-shadow-md">
               Get up to 50% off{" "}
             </p>
-            <Link to="/category">
+            <Link to="/category" className="pb-14">
               <button className="mt-6 px-4 md:px-6 lg:px-8 py-2 text-white font-bold text-sm md:text-md lg:text-lg bg-[var(--gradient-base-background-2)] rounded-3xl hover:bg-[var(--gradient-base-background-4)] transition">
                 Shop Now
               </button>
@@ -49,7 +53,7 @@ const Slider = () => {
             <p className="mt-4 text-sm md:text-xl text-white drop-shadow-md">
               Explore our latest collection and make playtime magical
             </p>
-            <Link to="/category">
+            <Link to="/category" className="pb-14">
               <button className="mt-6 px-4 md:px-6 lg:px-8 py-2 text-white font-bold text-sm md:text-md lg:text-lg bg-[var(--gradient-base-background-2)] rounded-3xl hover:bg-[var(--gradient-base-background-4)] transition">
                 Shop Now
               </button>
@@ -71,7 +75,7 @@ const Slider = () => {
             <p className="mt-4 text-sm md:text-xl text-white drop-shadow-md">
               Grab your favorite toys before the offer ends
             </p>
-            <Link to="/category">
+            <Link to="/category" className="pb-14">
               <button className="mt-6 px-4 md:px-6 lg:px-8 py-2 text-white font-bold text-sm md:text-md lg:text-lg bg-[var(--gradient-base-background-2)] rounded-3xl hover:bg-[var(--gradient-base-background-4)] transition">
                 Shop Now
               </button>
